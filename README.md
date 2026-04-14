@@ -49,7 +49,7 @@ I'm drawn to practical automation, clean abstractions, and problems where the me
 
 ### Previously
 
-- **CEO, Kentucky Air Charter** — ran a Part 135 operation; FAA compliance, ops, and safety programs
+- **CEO, Kentucky Air Charter** — ran a Part 91 operation; FAA compliance, ops, and safety programs
 - **Mechanical Engineer** — industrial systems design
 - **B.S., Samuel Ginn College of Engineering, Auburn University**
 
